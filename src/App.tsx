@@ -53,7 +53,7 @@ const response = await fetch(API_URL + '/maintenance', {
           <p>Property information coming soon.</p>
 
           <h3>Maintenance Requests</h3>
-          <form onSubmit={handleSumbit}>
+          <form onSubmit={handleSubmit}>
   <label htmlFor="issue">Describe the problem:</label>
   <br />
   <textarea
