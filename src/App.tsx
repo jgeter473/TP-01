@@ -39,7 +39,7 @@ const response = await fetch(API_URL + '/maintenance', {
   }
 };
 
-  return (a`
+  return (
     <Authenticator>
       {({ signOut, user }) => (
         <main style={{ padding: '30px' }}>
