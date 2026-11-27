@@ -24,7 +24,7 @@ const response = await fetch(API_URL + '/maintenance', {
         'Content-Type': 'application/json',
         Authorization: `Bearer ` + token,
       },
-      body: JSON.stringify({ issue }),
+      body: JSON.stringify({ description: issue }),
     });
 
     if (!response.ok) {
